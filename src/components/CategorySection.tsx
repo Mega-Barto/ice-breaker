@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import CardGrid from './CardGrid';
 
 interface CategorySectionProps {
@@ -7,31 +6,19 @@ interface CategorySectionProps {
   isSpecial?: boolean;
 }
 
-const CategorySection: React.FC<CategorySectionProps> = ({
+const CategorySection = ({
   category,
   questions,
   isSpecial = false,
-}) => {
-  const [isExpanded, setIsExpanded] = useState(false);
-
-  const toggleExpand = () => {
-    setIsExpanded(!isExpanded);
-  };
-
-  return (
-    <div className={`category-section${isSpecial ? ' category-section--special' : ''}`}>
-      <div
-        className={`category-title${isSpecial ? ' category-title--special' : ''} ${isExpanded ? 'expanded' : ''}`}
-        onClick={toggleExpand}
-      >
-        <span>{category}</span>
-        <span className="toggle-icon">{isExpanded ? '−' : '+'}</span>
-      </div>
-      <div className={`category-content ${isExpanded ? 'expanded' : 'collapsed'}`}>
-        <CardGrid questions={questions} />
-      </div>
+}: CategorySectionProps) => (
+  <details className={`category-section${isSpecial ? ' category-section--special' : ''}`}>
+    <summary className={`category-title${isSpecial ? ' category-title--special' : ''}`}>
+      {category}
+    </summary>
+    <div className="category-panel">
+      <CardGrid questions={questions} />
     </div>
-  );
-};
+  </details>
+);
 
 export default CategorySection;
