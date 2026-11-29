@@ -7,14 +7,17 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Ubuntu', 'sans-serif'],
+        sans: ['IBM Plex Sans', 'sans-serif'],
+        display: ['Barlow Condensed', 'sans-serif'],
+        mono: ['IBM Plex Mono', 'monospace'],
       },
       colors: {
-        ice: '#e0fbfc',
-        mist: '#c2dfe3',
-        slate: '#9db4c0',
-        storm: '#5c6b73',
-        deep: '#253237',
+        void: '#0A0D14',
+        industrial: '#1A2432',
+        steel: '#35485C',
+        concrete: '#72869A',
+        dust: '#C4C9CC',
+        signal: '#4C8FCB',
       },
     },
   },

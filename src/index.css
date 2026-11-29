@@ -8,13 +8,20 @@ html {
 }
 
 :root {
-  font-family: 'Ubuntu', sans-serif;
+  font-family: 'IBM Plex Sans', sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
-  color-scheme: light;
-  color: #253237;
-  background-color: #e0fbfc;
+  color-scheme: dark;
+  color: #c4c9cc;
+  background-color: #0a0d14;
+
+  --color-void: #0a0d14;
+  --color-industrial: #1a2432;
+  --color-steel: #35485c;
+  --color-concrete: #72869a;
+  --color-dust: #c4c9cc;
+  --color-signal: #4c8fcb;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -24,11 +31,11 @@ html {
 
 a {
   font-weight: 500;
-  color: #5c6b73;
+  color: var(--color-concrete);
   text-decoration: inherit;
 }
 a:hover {
-  color: #253237;
+  color: var(--color-signal);
 }
 
 body {
@@ -48,21 +55,23 @@ h1 {
 }
 
 button {
-  border-radius: 8px;
+  border-radius: 2px;
   border: 1px solid transparent;
   padding: 0.6em 1.2em;
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #253237;
-  color: #e0fbfc;
+  background-color: var(--color-industrial);
+  color: var(--color-dust);
   cursor: pointer;
-  transition: background-color 0.25s;
+  transition: border-color 0.2s, color 0.2s;
 }
 button:hover {
-  background-color: #5c6b73;
+  border-color: var(--color-signal);
+  color: var(--color-dust);
 }
 button:focus,
 button:focus-visible {
-  outline: 2px solid #9db4c0;
+  outline: 2px solid var(--color-signal);
+  outline-offset: 2px;
 }
