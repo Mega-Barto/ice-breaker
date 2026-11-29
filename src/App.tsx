@@ -3,6 +3,7 @@ import "./App.css";
 import CategorySection from "./components/CategorySection";
 import RandomQuestion from "./components/RandomQuestion";
 import InstructionsButton from "./components/InstructionsButton";
+import CategorySettingsButton from "./components/CategorySettingsButton";
 import questionsData from "./data/questions.json";
 import {
   BARTO_SELECTION_CATEGORY,
@@ -11,7 +12,13 @@ import {
   persistBartoUnlocked,
   readBartoUnlockedFromStorage,
 } from "./constants/categories";
+import {
+  isCategoryEnabled,
+  persistDisabledCategories,
+  readDisabledCategories,
+} from "./constants/categoryVisibility";
 import { FAVICON_SRC } from "./constants/assets";
+import ParallaxBackground from "./components/ParallaxBackground";
 
 interface QuestionCategory {
   category: string;
@@ -31,8 +38,21 @@ function App() {
     readBartoUnlockedFromStorage
   );
 
+  const regularCategories = categories.filter(
+    (group) => group.category !== BARTO_SELECTION_CATEGORY
+  );
+  const categoryNames = regularCategories.map((group) => group.category);
+
+  const [disabledCategories, setDisabledCategories] = useState(
+    () => readDisabledCategories(categoryNames)
+  );
+
+  const isCategoryActive = (category: string) =>
+    isCategoryEnabled(category, disabledCategories);
+
   const cardsForRandom: Question[] = categories
     .filter((group) => !isExcludedFromRandom(group.category))
+    .filter((group) => isCategoryActive(group.category))
     .flatMap(({ category, questions }) =>
       questions.map((question) => ({ category, question }))
     );
@@ -41,9 +61,29 @@ function App() {
     (group) => group.category === BARTO_SELECTION_CATEGORY
   );
   const bartoQuestions = bartoGroup?.questions ?? [];
-  const regularCategories = categories.filter(
-    (group) => group.category !== BARTO_SELECTION_CATEGORY
+
+  const visibleRegularCategories = regularCategories.filter((group) =>
+    isCategoryActive(group.category)
   );
+
+  const handleToggleCategory = (category: string, enabled: boolean) => {
+    setDisabledCategories((previous) => {
+      const next = new Set(previous);
+      if (enabled) {
+        next.delete(category);
+      } else {
+        next.add(category);
+      }
+      persistDisabledCategories(next);
+      return next;
+    });
+  };
+
+  const handleEnableAllCategories = () => {
+    const next = new Set<string>();
+    persistDisabledCategories(next);
+    setDisabledCategories(next);
+  };
 
   const handleBartoUnlock = () => {
     persistBartoUnlocked();
@@ -59,6 +99,7 @@ function App() {
 
   return (
     <>
+      <ParallaxBackground />
       <div className="app-container">
         <header className="main-title-hero" aria-label="Mega Ice-breaker">
           <div className="main-title-float">
@@ -86,7 +127,7 @@ function App() {
           <div className="barto-selection-container">
             <div className="barto-selection-header">
               <div className="divider divider--special">
-                <span>Barto&apos;s Selection</span>
+                <h2>Barto&apos;s Selection</h2>
               </div>
               <button
                 type="button"
@@ -110,22 +151,28 @@ function App() {
         )}
 
         <div className="divider">
-          <span>Todas las categorías</span>
+          <h2 id="categories-heading">Todas las categorías</h2>
         </div>
 
-        <div className="categories-container">
-          {regularCategories.map(({ category, questions }) => (
-            <CategorySection
-              key={category}
-              category={category}
-              questions={questions}
-            />
-          ))}
-        </div>
+        <section className="categories-container" aria-labelledby="categories-heading">
+          {visibleRegularCategories.length > 0 ? (
+            visibleRegularCategories.map(({ category, questions }) => (
+              <CategorySection
+                key={category}
+                category={category}
+                questions={questions}
+              />
+            ))
+          ) : (
+            <p className="categories-empty-hint">
+              No hay categorías visibles. Abre la configuración y activa al menos una.
+            </p>
+          )}
+        </section>
 
         <footer className="app-footer">
           <p>
-            Proyecto hecho con 😭 por{" "}
+            Proyecto hecho por{" "}
             <a
               href="https://www.instagram.com/mega_barto/"
               target="_blank"
@@ -137,10 +184,19 @@ function App() {
         </footer>
       </div>
 
-      <InstructionsButton
-        bartoSectionVisible={bartoSectionVisible}
-        onBartoUnlock={handleBartoUnlock}
-      />
+      <div className="floating-actions">
+        <CategorySettingsButton
+          categories={categoryNames}
+          disabledCategories={disabledCategories}
+          onToggleCategory={handleToggleCategory}
+          onEnableAll={handleEnableAllCategories}
+        />
+
+        <InstructionsButton
+          bartoSectionVisible={bartoSectionVisible}
+          onBartoUnlock={handleBartoUnlock}
+        />
+      </div>
     </>
   );
 }
