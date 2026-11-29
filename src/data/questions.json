@@ -12,7 +12,6 @@
       "¿Cuál es una pequeña cosa que siempre te alegra el día?",
       "¿Qué te hace sentir más tú mismo/a?",
       "¿Prefieres trabajar en equipo o por tu cuenta?",
-      "¿Qué situación te saca de tu zona de confort de buena manera?",
       "¿Qué rasgo de tu personalidad te costó más aceptar?",
       "¿Cómo reaccionas cuando algo no sale como esperabas?",
       "¿Qué tipo de ambiente te hace sentir más cómodo/a?",
@@ -21,8 +20,7 @@
       "¿Cómo describirían tus amigos cercanos tu forma de ser?",
       "¿Qué te cuesta más: pedir ayuda o decir que no?",
       "¿Cuál es tu forma de recargar energía después de un día agotador?",
-      "¿Qué parte de ti mismo/a te gustaría que los demás conocieran mejor?",
-      "¿Eres más de actuar rápido o de pensarlo mucho antes?"
+      "¿Qué parte de ti mismo/a te gustaría que los demás conocieran mejor?"
     ]
   },
   {
@@ -43,20 +41,20 @@
       "¿Qué libro, película o canción marcó tu infancia?",
       "¿Había algo que te daba mucho miedo de pequeño/a?",
       "¿Qué apodo tenías cuando eras niño/a?",
-      "¿Cuál fue tu primer gran logro que recuerdas con orgullo?",
-      "¿Qué historia te contaban que te encantaba escuchar?"
+      "¿Cuál fue tu primer gran logro que recuerdas con orgullo?"
     ]
   },
   {
     "category": "Gustos",
     "questions": [
-      "¿Qué tipo de música te emociona más?",
+      "¿Qué género de música te emociona más?",
       "¿Tienes algún hobby que te apasione?",
       "¿Qué comida te pone de buen humor casi siempre?",
       "¿Prefieres leer, ver algo o escuchar música para relajarte?",
-      "¿Qué tipo de planes de fin de semana disfrutas más?",
+      "¿Qué plan de fin de semana disfrutas más?",
       "¿Hay alguna canción que te recuerde a un momento importante?",
       "¿Qué lugar te gusta visitar una y otra vez?",
+      
       "¿Qué temporada del año disfrutas más y por qué?",
       "¿Cuál es tu bebida favorita para un día tranquilo?",
       "¿Qué tipo de clima te pone de mejor humor?",
@@ -70,6 +68,7 @@
       "¿Tienes alguna comida que no te cansas de comer?"
     ]
   },
+
   {
     "category": "Sueños y Aspiraciones",
     "questions": [
@@ -77,11 +76,11 @@
       "¿Qué te gustaría lograr en los próximos cinco años?",
       "¿Hay algún lugar en el mundo que desees visitar?",
       "¿Qué te inspira a seguir adelante en momentos difíciles?",
-      "Si pudieras aprender algo nuevo sin esfuerzo, ¿qué elegirías?",
+      "¿En qué cosa te gustaría ser un experto?",
       "¿Qué cosa pendiente te gustaría probar aunque sea una vez?",
       "¿Qué versión de ti mismo/a te gustaría cultivar con el tiempo?",
       "¿Qué te haría sentir que este año fue un buen año?",
-      "¿Qué proyecto personal te gustaría comenzar pronto?",
+      "¿Qué proyecto personal te gustaría comenzar/terminar pronto?",
       "¿Hay alguna habilidad artística que te gustaría desarrollar?",
       "¿Qué experiencia te gustaría vivir al menos una vez?",
       "¿Cómo te imaginas tu vida ideal en diez años?",
@@ -470,6 +469,27 @@
       "¿Alguna vez caíste en un rickroll?",
       "¿Qué país te gustaría visitar por su historia?",
       "¿Cuál fue tu primer contacto con internet y qué edad tenías?"
+    ]
+  },
+  {
+    "category": "NSFW",
+    "questions": [
+      "¿Tienes algun gusto culposo?",
+      "¿Cuál es tu zona erógena que pocos conocen?",
+      "¿Con cuántas personas en tu inbox has tenido algún tipo de contacto íntimo?",
+      "¿Te gusta hablar sucio o eres más bien del tipo silencioso?",
+      "¿Alguna vez has tenido un sueño erótico con alguien cercano?",
+      "¿Crees que aparentas tus gustos sobre el sexo?",
+      "¿Cuál sería tu palabra de seguridad?",
+      "¿Cuál es tu mayor logro de alcoba?",
+      "¿Cuál es tu parte del cuerpo favorita para besar, o para que te besen?",
+      "¿Qué es algo totalmente inocente que te excita?",
+      "¿Qué opinas del sexting?",
+      "En términos de atractivo físico, ¿Qué puntuación te darías tú del 1 al 10?",
+      "Sexualmente hablando, ¿Qué puntuación te darías tú del 1 al 10?",
+      "¿Masturbarte te causa culpa de algún tipo?",
+      "¿Alguna vez has fingido un orgasmo?",
+      "¿Con qué frecuencia te masturbas?"
     ]
   },
   {
