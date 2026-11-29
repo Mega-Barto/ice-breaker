@@ -86,8 +86,8 @@ const RandomQuestion: React.FC<RandomQuestionProps> = ({ cards }) => {
     <div className="random-question-container">
       <h2 className="random-title">Pregunta Aleatoria</h2>
       <div className={`random-card-wrapper${isRolling ? ' is-rolling' : ''}`}>
-        <div className="category-badge">{displayCard.category}</div>
         <div className={`random-card${isRolling ? ' random-card--rolling' : ''}`}>
+          <p className="category-badge">{displayCard.category}</p>
           <QuestionCard question={displayCard.question} alwaysShow />
         </div>
       </div>
