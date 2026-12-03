@@ -67,8 +67,7 @@ const CategorySettingsButton = ({
 
           <div className="instructions-content settings-modal-content">
             <p className="settings-modal-intro">
-              Activa o desactiva qué categorías aparecen en la lista y en la pregunta
-              aleatoria. Tus preferencias se guardan en este navegador.
+              Oculta las categorías que no quieres saber.
             </p>
 
             <div

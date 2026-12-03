@@ -139,9 +139,6 @@ function App() {
                 &times;
               </button>
             </div>
-            <p className="barto-selection-intro">
-              Preguntas curadas a mano — no salen en el sorteo aleatorio.
-            </p>
             <CategorySection
               category={BARTO_SELECTION_CATEGORY}
               questions={bartoQuestions}

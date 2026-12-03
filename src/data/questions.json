@@ -49,23 +49,21 @@
     "questions": [
       "¿Qué género de música te emociona más?",
       "¿Tienes algún hobby que te apasione?",
-      "¿Qué comida te pone de buen humor casi siempre?",
+      "¿Qué comida te pone de buen humor?",
       "¿Prefieres leer, ver algo o escuchar música para relajarte?",
       "¿Qué plan de fin de semana disfrutas más?",
       "¿Hay alguna canción que te recuerde a un momento importante?",
       "¿Qué lugar te gusta visitar una y otra vez?",
-      
       "¿Qué temporada del año disfrutas más y por qué?",
-      "¿Cuál es tu bebida favorita para un día tranquilo?",
-      "¿Qué tipo de clima te pone de mejor humor?",
+      "¿Cuál es tu bebida favorita sin licor?",
+      "¿Cuál es tu bebida favorita con licor?",
       "¿Prefieres el mar, la montaña o la ciudad?",
       "¿Qué sabor de helado elegirías siempre?",
       "¿Hay algún olor que te encante de forma especial?",
       "¿Qué tipo de ropa te hace sentir más cómodo/a?",
       "¿Prefieres desayunos dulces o salados?",
       "¿Cuál es tu postre favorito de todos los tiempos?",
-      "¿Qué actividad disfrutas hacer cuando llueve?",
-      "¿Tienes alguna comida que no te cansas de comer?"
+      "¿Qué actividad disfrutas hacer cuando llueve?"
     ]
   },
 
@@ -78,7 +76,6 @@
       "¿Qué te inspira a seguir adelante en momentos difíciles?",
       "¿En qué cosa te gustaría ser un experto?",
       "¿Qué cosa pendiente te gustaría probar aunque sea una vez?",
-      "¿Qué versión de ti mismo/a te gustaría cultivar con el tiempo?",
       "¿Qué te haría sentir que este año fue un buen año?",
       "¿Qué proyecto personal te gustaría comenzar/terminar pronto?",
       "¿Hay alguna habilidad artística que te gustaría desarrollar?",
@@ -96,10 +93,11 @@
     "category": "Relaciones y Vida Social",
     "questions": [
       "¿Qué valoras más en una amistad?",
+      "¿Qué valoras más en una pareja?",
       "¿Cómo sueles resolver los conflictos con los demás?",
       "¿Te consideras una persona extrovertida o introvertida?",
       "¿Qué tipo de personas te sacan de quicio?",
-      "¿Eres más de planes tranquilos o de salir a explorar?",
+      "¿Eres más de planes tranquilos o de salir a conocer?",
       "¿Qué tipo de conversaciones disfrutas más?",
       "Cuando conoces a alguien nuevo, ¿qué te llama más la atención?",
       "¿Cómo demuestras cariño a las personas que quieres?",
@@ -112,6 +110,8 @@
       "¿Cómo reaccionas cuando un amigo te decepciona?",
       "¿Qué actividad te gusta hacer con tus personas favoritas?",
       "¿Qué tipo de humor te conecta más con alguien?",
+      "¿Cuál es tu lenguaje del amor?",
+      "¿A donde te gusta ir con los amigos?",
       "¿Cómo sabes cuándo alguien se ha ganado tu confianza?",
       "¿Qué significa para ti la lealtad en una amistad?"
     ]
@@ -123,19 +123,16 @@
       "¿Qué significa para ti el éxito?",
       "¿Hay algo por lo que nunca estarías dispuesto/a a comprometerte?",
       "¿Qué importancia le das a la espiritualidad o religión en tu vida?",
-      "¿Qué causa social te conmueve más?",
       "¿Cómo te gusta celebrar los pequeños triunfos?",
       "¿Qué consejo te han dado que siempre recuerdas?",
       "¿Qué valor te parece esencial en cualquier persona?",
       "¿Qué te hace sentir orgulloso/a de ti mismo/a?",
-      "¿Qué crees que hace a una persona verdaderamente buena?",
       "¿Cómo defines la felicidad?",
       "¿Hay alguna creencia que hayas cambiado con el tiempo?",
       "¿Qué valor te inculcaron de pequeño/a que aún conservas?",
       "¿Qué opinas sobre el perdón? ¿Es siempre necesario?",
       "¿Qué significa para ti vivir con propósito?",
       "¿Cómo equilibras tus necesidades con las de los demás?",
-      "¿Qué injusticia te molesta más en el mundo?",
       "¿Crees en el destino o en que creamos nuestro propio camino?",
       "¿Qué te da esperanza cuando todo parece difícil?"
     ]
@@ -159,30 +156,32 @@
       "¿Qué creación tuya te ha dado más satisfacción?",
       "¿Te gusta cocinar o experimentar en la cocina?",
       "¿Qué pasatiempo abandonaste y te gustaría retomar?",
+      "¿Sopas de letras o crucigramas?",
+      "¿Con qué nivel de detalle puedes imaginar las cosas?",
+      "¿Cuando fue la última vez que escribiste algo?",
       "¿Disfrutas más crear algo desde cero o mejorar algo existente?"
     ]
   },
   {
     "category": "Romántico",
     "questions": [
-      "¿Qué pequeño gesto de cariño te hace sentir más especial?",
-      "¿Cómo describirías la sensación de estar enamorado/a?",
-      "Si pudieras crear un momento perfecto, ¿cómo sería?",
-      "¿Cuál es tu forma favorita de demostrar afecto cuando estás lejos?",
-      "¿Cuál es tu plan perfecto para una cita tranquila?",
-      "¿Qué pequeño detalle te hace sonreír sin querer?",
-      "¿Qué te hace sentir más conectado/a con alguien?",
-      "¿Qué importancia le das a la confianza en una relación?",
-      "¿Qué canción te recuerda a un momento romántico?",
-      "¿Cuál es tu lenguaje del amor favorito (palabras, tiempo, regalos, actos, contacto)?",
-      "¿Qué detalle inesperado te ha hecho sentir especial?",
-      "¿Prefieres las sorpresas o los planes organizados juntos?",
-      "¿Qué lugar te parece ideal para una primera cita?",
-      "¿Qué cualidad es innegociable para ti en una pareja?",
-      "¿Cómo te gusta que te demuestren cariño?",
-      "¿Qué significa para ti la complicidad en una relación?",
-      "¿Crees en el amor a primera vista o en el que se construye?",
-      "¿Qué recuerdo romántico guardarías para siempre?"
+      "¿Qué gesto, por pequeño que parezca, puede hacer que te sientas apreciado/a?",
+      "¿Cómo describirías esa sensación de saber que alguien empieza a ocupar un lugar especial en tu vida?",
+      "¿Cómo consigues hacerle sentir tu presencia a alguien cuando la distancia no permite un abrazo?",
+      "¿Cómo sería esa cita sencilla que recordarías con una sonrisa incluso muchos años después?",
+      "¿Qué detalle aparentemente insignificante tiene el poder de alegrarte el día?",
+      "¿En qué momento sientes que dejas de compartir tiempo con alguien y comienzas a conectar de verdad?",
+      "¿Qué significa para ti confiarle a alguien no solo tus alegrías, sino también tus partes más vulnerables?",
+      "¿Qué canción elegirías como banda sonora de una historia de amor que te gustaría vivir?",
+      "¿Qué te hace sentir más amado/a: escuchar palabras bonitas, compartir tiempo, recibir detalles, sentir apoyo o disfrutar del contacto físico?",
+      "¿Cuál ha sido uno de esos gestos inesperados que se quedaron contigo mucho después de haber ocurrido?",
+      "¿Qué te resulta más emocionante: una sorpresa preparada en secreto o construir juntos un plan que ambos esperan con ilusión?",
+      "¿Qué escenario elegirías para una primera cita en la que el tiempo pareciera pasar demasiado rápido?",
+      "¿Qué cualidad te haría admirar a una persona incluso después de que desaparecieran las mariposas del comienzo?",
+      "¿De qué manera te gusta que alguien te recuerde que piensa en ti, incluso en medio de un día cualquiera?",
+      "¿Cómo sabes que tienes una complicidad especial con alguien, de esas que no necesitan demasiadas palabras?",
+      "¿Crees que el amor comienza con una chispa inesperada o se revela poco a poco al conocer de verdad a alguien?",
+      "Si pudieras conservar intacto un instante de amor para volver a él cuando quisieras, ¿cuál sería?"
     ]
   },
   {
@@ -216,15 +215,10 @@
       "¿Prefieres películas que te hagan reír, pensar o emocionarte?",
       "¿Qué película te enseñó algo que no olvidaste?",
       "¿Cuál es la película que más te ha hecho llorar?",
-      "¿Qué director o directora admiras más?",
       "¿Hay alguna película que te gustaría ver por primera vez otra vez?",
-      "¿Qué personaje de película te identifica más?",
       "¿Prefieres ver películas solo/a o en compañía?",
-      "¿Cuál es tu película favorita para ver en Navidad o fechas especiales?",
-      "¿Qué banda sonora de película te encanta?",
-      "¿Palomitas dulces o saladas para el cine?",
-      "¿Qué película te dejó pensando durante días?",
-      "¿Hay algún remake que te haya gustado más que el original?"
+      "¿Cuál es tu película favorita para ver en fechas especiales?",
+      "¿Palomitas dulces o saladas para el cine?"
     ]
   },
   {
